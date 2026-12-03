@@ -9,7 +9,16 @@ This branch collects every site change waiting for the next publish, so the site
 publish checker fix were folded into `main` (commit 6ae90e8, not live yet); they go out with the
 next publish from `main`. The list starts fresh below.*
 
-Nothing waiting.
+1. **Booking buttons open Cristina's 10-minute consultation directly** (Wed 12/02): on the EMDR and
+   Women's Trauma pages, every "New Clients" / "Request an appointment" button now opens the booking
+   window already set to Cristina and her 10-minute phone consultation, so a visitor's next click is
+   choosing in person or video. Before, the popup opened on "choose a clinician" (or, for the plain
+   links, her old SimplePractice homepage, where they had to click "Request appointment" again). Uses
+   SimplePractice's own widget settings (`data-spwidget-clinician-id`, `data-spwidget-cpt-code-id`, the
+   same clinician ID the Team page's "Schedule with Cristina" button already uses); the link behind each
+   button, used if the popup script fails, goes straight to the same step in the client portal. The
+   booking script itself and the Existing Clients links are unchanged. Files: `services/emdr.html`,
+   `services/trauma-therapy-for-women.html`.
 
 ## How to add a change
 
