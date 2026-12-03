@@ -25,6 +25,11 @@ next publish from `main`. The list starts fresh below.*
    "New Clients · Book" says "Book a 10-minute call". The ad promises a 10-minute phone consultation,
    so the page now says the same thing. The header's "New Clients" button keeps its wording. Never
    "free" (Florida 456.062). Files: the same two pages.
+3. **Cristina's photo near the top** (Wed 12/02): both pages showed no face, only a stock mug photo. The
+   hero now has a small portrait with "Cristina Ally, LMHC · Winter Park and telehealth in Florida",
+   right above the booking button. It is a 17 KB square crop of her Team page portrait
+   (`assets/team/cristina-portrait-240.jpg`, new file; the original is untouched), same alt text as the
+   About and Team pages, so the page stays fast. Files: the same two pages plus the new image.
 
 ## How to add a change
 
