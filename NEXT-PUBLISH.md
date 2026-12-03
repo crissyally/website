@@ -19,6 +19,12 @@ next publish from `main`. The list starts fresh below.*
    button, used if the popup script fails, goes straight to the same step in the client portal. The
    booking script itself and the Existing Clients links are unchanged. Files: `services/emdr.html`,
    `services/trauma-therapy-for-women.html`.
+2. **Booking button wording matches the ad** (Wed 12/02): on the same two pages the main button now
+   reads "Book your 10-minute phone consultation" ("Book a 10-minute call" on phones, where the long
+   version would not fit), the bottom band's button says "Book a 10-minute call", and the menu's
+   "New Clients · Book" says "Book a 10-minute call". The ad promises a 10-minute phone consultation,
+   so the page now says the same thing. The header's "New Clients" button keeps its wording. Never
+   "free" (Florida 456.062). Files: the same two pages.
 
 ## How to add a change
 
