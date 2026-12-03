@@ -30,6 +30,12 @@ next publish from `main`. The list starts fresh below.*
    right above the booking button. It is a 17 KB square crop of her Team page portrait
    (`assets/team/cristina-portrait-240.jpg`, new file; the original is untouched), same alt text as the
    About and Team pages, so the page stays fast. Files: the same two pages plus the new image.
+4. **More chances to book** (Wed 12/02): a booking button right after "A little about me" on both
+   pages, plus a slim "Book a 10-minute call" bar along the bottom of the screen on phones only. The
+   bar tucks away while the top button, the bottom booking band or the footer is on screen, so it never
+   sits over the footer, and it does not slide for visitors who have reduced motion turned on. Reuses
+   the site's existing button styles; the new styling lives only on these two pages. Files: the same
+   two pages.
 
 ## How to add a change
 

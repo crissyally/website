@@ -350,6 +350,17 @@
 .lp-byline{display:flex;align-items:center;gap:16px;margin-top:1.7rem}
 .lp-byline img{width:96px;height:96px;flex:0 0 96px;object-fit:cover;border-radius:20px;box-shadow:0 34px 70px -42px var(--shadow)}
 .page-hero .lp-byline p{margin:0;font-size:1rem;color:var(--espresso);max-width:none}
+.svc .lp-cta{margin:1.6rem 0 2rem}
+.svc .lp-cta a.btn,.svc .lp-cta a.btn:hover{color:var(--cream)}
+.lp-sticky{display:none}
+@media(max-width:760px){
+  .lp-sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:rgba(248,248,236,.94);
+    backdrop-filter:blur(12px);box-shadow:0 -1px 0 var(--espresso-08);transition:transform .3s ease,visibility .3s}
+  .lp-sticky .btn{width:100%}
+  .lp-sticky.is-hidden{transform:translateY(110%);visibility:hidden}
+}
+@media(prefers-reduced-motion:reduce){.lp-sticky{transition:none}}
 </style>
 </head>
 <body>
@@ -441,6 +452,10 @@
 <h2>A little about me</h2>
 <p>I'm Cristina, and I'm the owner of Flourish. I'm passionate about walking alongside trauma survivors, leading groups, and using expressive arts in healing. My work has included serving survivors of human trafficking and leading recovery groups for women across the Orlando area. <a href="/about">Read more about me</a>.</p>
 <p>Whatever brought you here, be patient with yourself. It will be an honor to walk alongside you.</p>
+
+<p class="lp-cta"><a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
+         data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind><span class="lp-long">Book your 10-minute phone consultation</span><span class="lp-short">Book a 10-minute call</span></a></p>
 
 <div class="pullout">
   <p><b>You are not what happened to you.</b> With the right support, the person underneath it can finally flourish.</p>
@@ -552,6 +567,18 @@
   <div class="foot-bottom"><span>&copy; 2026 Flourish Counseling Co. &middot; Winter Park, FL</span><span>Cristina Ally, Licensed Mental Health Counselor (LMHC)</span></div>
 </footer>
 
+<div class="lp-sticky" id="lp-sticky">
+  <a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
+         data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind>Book a 10-minute call</a>
+</div>
+<script>
+/* Phone-only booking bar: hidden while the hero button, the bottom booking band or the footer is on screen. */
+(function(){var bar=document.getElementById('lp-sticky');if(!bar||!('IntersectionObserver' in window))return;
+var seen=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});
+bar.classList.toggle('is-hidden',seen.size>0);});
+['.page-hero .cta-row','.cta-band','footer.site'].forEach(function(q){var el=document.querySelector(q);if(el)io.observe(el);});})();
+</script>
 <script src="/js/site.js?v=3"></script>
 <script src="https://widget-cdn.simplepractice.com/assets/integration-1.0.js" async></script>
 </body>
