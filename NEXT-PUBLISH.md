@@ -36,6 +36,12 @@ next publish from `main`. The list starts fresh below.*
    sits over the footer, and it does not slide for visitors who have reduced motion turned on. Reuses
    the site's existing button styles; the new styling lives only on these two pages. Files: the same
    two pages.
+5. **EMDR page: the unconfirmed $370 double-session line is gone** (Wed 12/02): removed "EMDR is often
+   scheduled as an extended (double) session at $370" from the practical details, "and EMDR is often
+   scheduled as a double session" from the insurance answer (visible FAQ and its search data), and the
+   matching $370 entry in the page's search data. Nobody had confirmed with Crissy that EMDR is often a
+   double session. The page still says $185 per 50-minute session; the Rates page is untouched.
+   File: `services/emdr.html`.
 
 ## How to add a change
 
