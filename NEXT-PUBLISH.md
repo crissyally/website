@@ -43,6 +43,43 @@ next publish from `main`. The list starts fresh below.*
    double session. The page still says $185 per 50-minute session; the Rates page is untouched.
    File: `services/emdr.html`.
 
+## Questions for Crissy (not changes; nothing below has been edited)
+
+These came up while preparing the ad landing pages. Each needs her answer before anything changes.
+
+a. **EMDR page, "How we'll work together":** it says "protocol sessions are scheduled as extended
+   sessions so we have room to finish." Is that still true for her? If not, we take the sentence out;
+   if it is, it stays as written.
+b. **EMDR page, "What EMDR can help with":** the list names addictions, pain disorders, body dysmorphic
+   disorders and personality disorders alongside trauma. The ads are about trauma, so a shorter list
+   (PTSD, panic, phobias, disturbing memories, complicated grief, the effects of sexual or physical
+   abuse) would match what ad visitors came for. Keep the full list, shorten it, or her own wording?
+c. **Every booking button site-wide:** should the rest of the site's "New Clients" / "Request an
+   appointment" buttons also open straight on her 10-minute consultation (proposal below)?
+d. **The booking window says "No Charge":** the consultation's name in her SimplePractice account is
+   "Initial Phone Consultation - No Charge (10 minutes)", and every ad visitor now sees it on the first
+   booking step. The website itself avoids "free" / "no charge" because of Florida 456.062. Does she want
+   to rename the service in SimplePractice (for example "Initial Phone Consultation (10 minutes)")? That
+   is a setting in her account, not a website change.
+
+## Proposal (not done): the direct booking link everywhere
+
+On every other page, "New Clients" and "Request an appointment" still open the booking window on
+"choose a clinician", and the menu's "New Clients · Book", the footer's "Request Appointment" and the
+"client portal" links in body text still go to her old SimplePractice homepage (a different look, "Live a
+life you love..."), where a visitor has to click "Request appointment" again. If Crissy says yes to
+question (c), the same change as item 1 above applies site-wide:
+
+- Popup buttons: drop `data-spwidget-scope-global` and add `data-spwidget-channel="client_portal"
+  data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770"` (Cristina, then her
+  10-minute consultation). Tested 12/02: the popup opens on "Select location" with both already chosen.
+- Plain links: `https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&cptCodeId=29901770&preselected=true`
+  (opens the same step in the client portal).
+- Keep "Existing Clients" / sign-in links as they are. On the Team page, Luzelena's button should keep
+  pointing at her own booking, and the IDs would need updating if Crissy ever renames or replaces the
+  consultation service in SimplePractice (the official per-clinician links are under Settings >
+  Scheduling and inquiries > Request and contact links in her account).
+
 ## How to add a change
 
 Commit on `drafts/next-publish` (pull first). Keep each change its own commit with a plain message,
