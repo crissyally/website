@@ -128,22 +128,15 @@
     },
     {
      "@type": "Offer",
-     "name": "Extended (double) EMDR session",
-     "price": "370",
-     "priceCurrency": "USD",
-     "description": "EMDR is often scheduled as an extended (double) session, $370, self-pay."
-    },
-    {
-     "@type": "Offer",
      "name": "10-minute phone consultation",
-     "url": "https://flourish-counseling.clientsecure.me/",
+     "url": "https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&cptCodeId=29901770&preselected=true",
      "description": "The first step: a 10-minute phone consultation to see if we're a good fit, requested through the client portal."
     }
    ],
    "potentialAction": {
     "@type": "ReserveAction",
     "name": "Request a 10-minute phone consultation",
-    "target": "https://flourish-counseling.clientsecure.me/"
+    "target": "https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&cptCodeId=29901770&preselected=true"
    }
   },
   {
@@ -334,7 +327,7 @@
    "name": "Do you take insurance?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No, all sessions are self-pay. A session is $185 for 50 minutes, and EMDR is often scheduled as a double session. If you have out-of-network benefits, I can give you a superbill on request to send to your insurer, and HSA and FSA cards work too."
+    "text": "No, all sessions are self-pay. A session is $185 for 50 minutes. If you have out-of-network benefits, I can give you a superbill on request to send to your insurer, and HSA and FSA cards work too."
    }
   },
   {
@@ -348,6 +341,25 @@
  ]
 }
 </script>
+<style>
+/* ---- landing page booking (Google Ads pages: EMDR, Trauma Therapy for Women) ---- */
+.lp-short{display:none}
+@media(max-width:520px){.lp-long{display:none}.lp-short{display:inline}}
+.lp-byline{display:flex;align-items:center;gap:16px;margin-top:1.7rem}
+.lp-byline img{width:96px;height:96px;flex:0 0 96px;object-fit:cover;border-radius:20px;box-shadow:0 34px 70px -42px var(--shadow)}
+.page-hero .lp-byline p{margin:0;font-size:1rem;color:var(--espresso);max-width:none}
+.svc .lp-cta{margin:1.6rem 0 2rem}
+.svc .lp-cta a.btn,.svc .lp-cta a.btn:hover{color:var(--cream)}
+.lp-sticky{display:none}
+@media(max-width:760px){
+  .lp-sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:90;
+    padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:rgba(248,248,236,.94);
+    backdrop-filter:blur(12px);box-shadow:0 -1px 0 var(--espresso-08);transition:transform .3s ease,visibility .3s}
+  .lp-sticky .btn{width:100%}
+  .lp-sticky.is-hidden{transform:translateY(110%);visibility:hidden}
+}
+@media(prefers-reduced-motion:reduce){.lp-sticky{transition:none}}
+</style>
 </head>
 <body>
 
@@ -368,9 +380,9 @@
     </nav>
     <div class="nav-actions">
       <a class="btn btn-ghost ghost-existing" href="https://flourish-counseling.clientsecure.me/sign-in" target="_blank" rel="noopener">Existing Clients</a>
-      <a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener"
+      <a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
          data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
-         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-scope-global data-spwidget-autobind>New Clients</a>
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind>New Clients</a>
     </div>
     <button class="menu-btn" aria-label="Open menu">&#9776;</button>
   </div>
@@ -389,7 +401,7 @@
   <a href="/contact">Contact</a>
 
   <a class="btn btn-ghost" href="https://flourish-counseling.clientsecure.me/sign-in" target="_blank" rel="noopener">Existing Clients &middot; Portal</a>
-  <a class="btn btn-solid" href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener">New Clients &middot; Book</a>
+  <a class="btn btn-solid" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener">Book a 10-minute call</a>
 </div>
 
 <section class="page-hero">
@@ -398,10 +410,11 @@
     <h1 class="eyebrow reveal">EMDR therapy in Winter Park, FL</h1>
     <h2 class="t-title reveal">EMDR, for memories that never settled.</h2>
     <p class="reveal">A gentle, structured way to help painful memories finally feel like the past, in Winter Park and Orlando, and by secure telehealth anywhere in Florida.</p>
+    <div class="lp-byline reveal"><img src="/assets/team/cristina-portrait-240.jpg" alt="Cristina Ally, LMHC" width="96" height="96" decoding="async"><p>Cristina Ally, LMHC &middot; Winter Park and telehealth in Florida</p></div>
     <div class="cta-row reveal mt-m" style="display:flex;gap:14px;flex-wrap:wrap">
-      <a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener"
+      <a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
          data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
-         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-scope-global data-spwidget-autobind>Request an appointment</a>
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind><span class="lp-long">Book your 10-minute phone consultation</span><span class="lp-short">Book a 10-minute call</span></a>
     </div>
   </div>
 </section>
@@ -442,6 +455,10 @@
 <p>I'm Cristina, the owner of Flourish and an EMDR-trained therapist here in Winter Park. I use EMDR alongside Accelerated Resolution Therapy and the Reconsolidation of Traumatic Memories. I enjoy using these tools to resolve traumatic memories with my adult clients, and I'm passionate about using expressive arts in healing, too. <a href="/about">Read more about me</a>.</p>
 <p>If something has been stuck for a long time, it would be an honor to help it finally feel like the past.</p>
 
+<p class="lp-cta"><a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
+         data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind><span class="lp-long">Book your 10-minute phone consultation</span><span class="lp-short">Book a 10-minute call</span></a></p>
+
 <div class="pullout">
   <p><b>You don't have to retell your story over and over to be free of it.</b> We work with the memory itself, gently, at a pace that feels right to you.</p>
 </div>
@@ -452,8 +469,8 @@
     <li><b>Who I see:</b> Adults, especially women and trauma survivors, with memories that still feel raw.</li>
     <li><b>Where:</b> In person at 2431 Aloma Ave., Suite 111, Winter Park, near Orlando, or by secure telehealth anywhere in Florida.</li>
     <li><b>Who you'll see:</b> Cristina Ally, Licensed Mental Health Counselor (LMHC) and National Certified Counselor (NCC), EMDR trained and also trained in Accelerated Resolution Therapy (ART) and the Reconsolidation of Traumatic Memories.</li>
-    <li><b>Fees:</b> $185 per 50-minute session, self-pay. EMDR is often scheduled as an extended (double) session at $370. I can give you a superbill on request, and HSA and FSA cards are welcome.</li>
-    <li><b>How to start:</b> A 10-minute phone consultation, which you can request through the <a href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener">client portal</a>.</li>
+    <li><b>Fees:</b> $185 per 50-minute session, self-pay. I can give you a superbill on request, and HSA and FSA cards are welcome.</li>
+    <li><b>How to start:</b> A 10-minute phone consultation, which you can request through the <a href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener">client portal</a>.</li>
   </ul>
 </div>
 
@@ -502,8 +519,8 @@
     <details><summary>Do you offer EMDR therapy in Winter Park?</summary><p>Yes. I'm Cristina Ally, LMHC, an EMDR-trained therapist, and I offer EMDR in person at our Winter Park office near Orlando and by secure telehealth for clients anywhere in Florida.</p></details>
     <details><summary>Is EMDR evidence-based?</summary><p>Yes. The World Health Organization's <a href="https://www.emdria.org/resource/guidelines-for-the-management-of-conditions-specifically-related-to-stress-world-health-organization/" target="_blank" rel="noopener">2013 guidelines</a> list EMDR among the therapies recommended for adults with PTSD, and the <a href="https://www.acpjournals.org/doi/10.7326/M23-2757" target="_blank" rel="noopener">2023 VA/DoD PTSD guideline</a> gives it a strong recommendation.</p></details>
     <details><summary>Do I have to talk through every detail of what happened?</summary><p>No. EMDR works with the memory itself, so you don't have to tell me every detail of what happened. You stay in charge of the pace the whole way.</p></details>
-    <details><summary>Do you take insurance?</summary><p>No, all sessions are self-pay. A session is $185 for 50 minutes, and EMDR is often scheduled as a double session. If you have out-of-network benefits, I can give you a superbill on request to send to your insurer, and HSA and FSA cards work too.</p></details>
-    <details><summary>How do I get started?</summary><p>Start with a 10-minute phone consultation. You can ask me anything about EMDR, and we'll see together whether it's the right fit. You can request one anytime through the <a href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener">client portal</a>.</p></details>
+    <details><summary>Do you take insurance?</summary><p>No, all sessions are self-pay. A session is $185 for 50 minutes. If you have out-of-network benefits, I can give you a superbill on request to send to your insurer, and HSA and FSA cards work too.</p></details>
+    <details><summary>How do I get started?</summary><p>Start with a 10-minute phone consultation. You can ask me anything about EMDR, and we'll see together whether it's the right fit. You can request one anytime through the <a href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener">client portal</a>.</p></details>
     </div>
   </div>
 </section>
@@ -512,11 +529,11 @@
   <div class="inner reveal">
     <span class="eyebrow" style="color:var(--blush)">Begin When You're Ready</span>
     <h2 class="t-title mt-s">Not sure where to start?</h2>
-    <p>Request an appointment and we'll help you find the right fit. Already a client? Sign in to your portal.</p>
+    <p>Book your 10-minute phone consultation and we'll help you find the right fit. Already a client? Sign in to your portal.</p>
     <div class="row">
-      <a class="btn btn-blush stack spwidget-button" href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener"
+      <a class="btn btn-blush stack spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
          data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
-         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-scope-global data-spwidget-autobind>New Clients<span class="sub">Request an appointment</span></a>
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind>Book a 10-minute call<span class="sub">New clients start here</span></a>
       <a class="btn btn-cream stack" href="https://flourish-counseling.clientsecure.me/sign-in" target="_blank" rel="noopener">Existing Clients<span class="sub">Client portal sign-in</span></a>
     </div>
     <p class="faq-link">Have questions? <a href="/faq">See our FAQ</a>.</p>
@@ -549,11 +566,23 @@
       <a href="/services/sand-tray">Sand Tray</a>
       <a href="/services/grief-counseling">Grief Counseling</a>
     </div>
-    <div><h4>Clients</h4><a href="https://flourish-counseling.clientsecure.me/" target="_blank" rel="noopener">Request Appointment</a><a href="https://flourish-counseling.clientsecure.me/sign-in" target="_blank" rel="noopener">Client Portal Sign-in</a><a href="/rates">Good Faith Estimate</a></div>
+    <div><h4>Clients</h4><a href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener">Request Appointment</a><a href="https://flourish-counseling.clientsecure.me/sign-in" target="_blank" rel="noopener">Client Portal Sign-in</a><a href="/rates">Good Faith Estimate</a></div>
   </div>
   <div class="foot-bottom"><span>&copy; 2026 Flourish Counseling Co. &middot; Winter Park, FL</span><span>Cristina Ally, Licensed Mental Health Counselor (LMHC)</span></div>
 </footer>
 
+<div class="lp-sticky" id="lp-sticky">
+  <a class="btn btn-solid spwidget-button" href="https://flourish-counseling.clientsecure.me/request/service?clinicianId=720922&amp;cptCodeId=29901770&amp;preselected=true" target="_blank" rel="noopener"
+         data-spwidget-scope-id="4885eedf-a778-413e-b03f-e95c99540f27" data-spwidget-scope-uri="flourish-counseling"
+         data-spwidget-application-id="7c72cb9f9a9b913654bb89d6c7b4e71a77911b30192051da35384b4d0c6d505b" data-spwidget-type="OAR" data-spwidget-channel="client_portal" data-spwidget-clinician-id="720922" data-spwidget-cpt-code-id="29901770" data-spwidget-autobind>Book a 10-minute call</a>
+</div>
+<script>
+/* Phone-only booking bar: hidden while the hero button, the bottom booking band or the footer is on screen. */
+(function(){var bar=document.getElementById('lp-sticky');if(!bar||!('IntersectionObserver' in window))return;
+var seen=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});
+bar.classList.toggle('is-hidden',seen.size>0);});
+['.page-hero .cta-row','.cta-band','footer.site'].forEach(function(q){var el=document.querySelector(q);if(el)io.observe(el);});})();
+</script>
 <script src="/js/site.js?v=3"></script>
 <script src="https://widget-cdn.simplepractice.com/assets/integration-1.0.js" async></script>
 </body>
