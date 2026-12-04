@@ -71,3 +71,4 @@ to stop after any change and pick up later):
 
 Never publish, merge into `main`, open a pull request, or deploy from this branch. When she is done,
 tell her Claude and Kevin will publish everything together in one deploy.
+- **Thu 12/03, proposed (Kevin to decide after preview):** one quiet line under the bottom booking buttons on both ad landing pages, "Already know you'd like to start? Request your first 50-minute session.", opening the booking widget with Cristina and her 50-minute intake (cpt 35167798) pre-selected. The main buttons stay on the 10-minute consultation. Files: `services/emdr.html`, `services/trauma-therapy-for-women.html`.
