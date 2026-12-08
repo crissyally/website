@@ -5,17 +5,22 @@ This branch collects every site change waiting for the next publish, so the site
 
 ## What is in it
 
-*Thu 12/03's batch (the ad landing page booking changes) published (commit 21c7db9). The list starts
-fresh below.*
+*Live already (published earlier): the ad-page booking-button counter (12/03) and the booking-link changes.
+This bundle is on branch `drafts/bundle-1208`, built fresh from main on Mon 12/07 for Kevin's review.*
 
-1. **Count presses of the booking buttons on the two ad pages** (Thu 12/03): on the EMDR and Women's
-   Trauma pages, each press of a booking button adds one to a tally of which page and which button (top,
-   after "A little about me", bottom band, phone bar, header, menu, footer, text link), so we can tell
-   "visitors don't press the button" apart from "they press it but don't finish booking". Counts only:
-   no cookies, no identifiers, nothing about the visitor is stored, and no Google or Meta tag. The tally
-   lives on Kevin's Cloudflare account (`flourish-clicks.pages.dev`). The booking buttons themselves are
-   untouched and the booking window opens exactly as before (tested). Files: `js/booking-clicks.js` (new),
-   one script line in `services/emdr.html` and `services/trauma-therapy-for-women.html`.
+1. **Listener's guides 1-3, new design** (Cristina's mockup, 12/07): small print with the episode and page
+   number on every page, "New episodes and email updates: sexologyexplained.com", and her contact card
+   (photo, title, website, QR code to /contact). Files: `assets/podcasts/guides/sexology-explained-0{1,2,3}-guide.pdf`.
+2. **Visitor counter on the 15 pages that never had it**: the two ad pages (EMDR, Women's Trauma), the other
+   service pages, the services hub, the blog index and 7 posts. The same cookie-free Cloudflare Web Analytics
+   snippet as every other page; visitors see no change. Lets us compare ad visits with booking presses.
+3. **Podcast page link counts**: `js/podcast-clicks.js` sends only "podcasts" plus the kind of link pressed
+   (guide-ep1..9, spotify, instagram, linkedin, subscribe, question-form) to the same counts-only tally. Needs the
+   tally service update (flourish-clicks, crissy-finance commit 09e8c68) deployed at the same time, or the
+   counts are rejected (harmlessly). Tested 12/07 in a browser: no script errors, correct labels.
+
+Not in this bundle: the questions for Crissy below and the site-wide booking proposal (need her answers),
+the draft online-therapy page and team roster (stale drafts).
 
 ## Questions for Crissy (not changes; nothing below has been edited)
 
