@@ -73,3 +73,4 @@ http://flourish-counseling.co/*       https://flourish-counseling.co/:splat  301
 /SEO-AND-AEO.md    /404.html  404!
 /.gitignore        /404.html  404!
 /.deploy/*         /404.html  404!
+/services/online-therapy-florida.html  /services/online-therapy-florida  301!
