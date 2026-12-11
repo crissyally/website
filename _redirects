@@ -51,9 +51,10 @@ http://flourish-counseling.co/*       https://flourish-counseling.co/:splat  301
 /emdr                                /services/emdr                  301
 /grief-bereavement-counseling        /services/grief-counseling      301
 /services-provided                   /services                       301
-/telehealth-services                 /services                       301
+/telehealth-services                 /services/online-therapy-florida  301
 /play-therapy                        /services                       301
 /family-counseling                   /services                       301
+/services/online-therapy-florida.html  /services/online-therapy-florida  301!
 # --- /services:specialty-pages ---
 
 # --- card:qr ---
@@ -73,4 +74,3 @@ http://flourish-counseling.co/*       https://flourish-counseling.co/:splat  301
 /SEO-AND-AEO.md    /404.html  404!
 /.gitignore        /404.html  404!
 /.deploy/*         /404.html  404!
-/services/online-therapy-florida.html  /services/online-therapy-florida  301!

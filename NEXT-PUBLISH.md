@@ -3,7 +3,18 @@
 This branch collects every site change waiting for the next publish, so the site deploys once
 (Netlify builds only `main`; this branch costs no deploy credits). Nothing here is live.
 
-## What is in it
+## What is in it (branch `drafts/online-therapy-1211`, for Cristina's read, Fri 12/11)
+
+1. **New page: Online Therapy and EMDR in Florida** (`services/online-therapy-florida.html`). Built from lines already on the site. Sand tray is noted as in person only. Booking buttons open the portal with Cristina pre-selected (the person picks the service), the same as the trauma page; the two links worded "Request a 10-minute consultation through the client portal" open the consultation directly. No phone-call buttons. The EMDR extended-session line is NOT on this page (still question a below).
+   One new sentence to confirm: "Online sessions are for clients in Florida, so you'll need to be in Florida at the time of your session."
+2. **Links to it**: Services hub ("More about online therapy") and the EMDR page; sitemap entry; `/services/online-therapy-florida.html` redirect; the old `/telehealth-services` address now points to the new page (Kevin's ok 12/11).
+3. **Trauma recovery page**: small "Trauma therapy in Winter Park, FL" label above the headline (headline unchanged), "(PTSD)" after post-traumatic stress, "a trauma therapist here in Winter Park" in the bio line, search descriptions say "Trauma therapy", and the about page links "trauma survivors" to the trauma page.
+
+One publish after her yes. Nothing is live.
+
+## Earlier bundle (published 12/07-12/08)
+
+### What was in it
 
 *Live already (published earlier): the ad-page booking-button counter (12/03) and the booking-link changes.
 This bundle is on branch `drafts/bundle-1208`, built fresh from main on Mon 12/07 for Kevin's review.*
